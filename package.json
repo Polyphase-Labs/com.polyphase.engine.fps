@@ -1,0 +1,23 @@
+{
+    "name": "com.polyphase.engine.fps",
+    "author": "Justin Jaro",
+    "description": "FPS framework for Polyphase: input bindings (Shoot1/2/3, Reload, weapon swap, pause, Z-lock), navmesh-driven enemy AI with combat tunables, mission/objective system with story brief hooks, and main / pause / settings menus. Builds on com.polyphase.engine.combat.core.",
+    "version": "1.0.0",
+    "dependencies": {
+        "com.polyphase.engine.combat.core": "^1.0.0",
+        "com.polyphase.system.rpg.mission.core": "^1.0.0"
+    },
+    "native": {
+        "target": "engine",
+        "sourceDir": "Source",
+        "binaryName": "com.polyphase.engine.fps",
+        "entrySymbol": "PolyphasePlugin_GetDesc",
+        "apiVersion": 4,
+        "resolveMode": "source",
+        "binaries": [],
+        "dependencies": [
+            "com.polyphase.engine.combat.core",
+            "com.polyphase.system.rpg.mission.core"
+        ]
+    }
+}
